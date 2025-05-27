@@ -1,1 +1,1 @@
-# mtp_curriculum
+# Pre-Training Curriculum for Multi-Token Prediction in Language Models
